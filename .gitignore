@@ -1,0 +1,22 @@
+# Build & Temporary Files
+bin/*.obj
+bin/*.pdb
+bin/*.ilk
+bin/imgui.ini
+imgui.ini
+
+# Output dumps
+TenzoDump/
+DummyDll/
+*.dat
+*.so
+*.cs
+*.json
+*.h
+*.pyc
+__pycache__/
+
+# IDE
+.vs/
+.vscode/
+.idea/
